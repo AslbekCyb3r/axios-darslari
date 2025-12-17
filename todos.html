@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>todos</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Axios CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+
+<body>
+    <div class="max-w-7xl mx-auto bg-white shadow-xl rounded-xl p-6">
+        <h1 class="text-2xl font-bold mb-6 text-center">albums Jadvali</h1>
+
+        <table class="w-full border-collapse">
+            <thead>
+                <tr class="bg-gray-200 text-gray-700">
+                    <th class="border px-4 py-2">userId</th>
+                    <th class="border px-4 py-2">id</th>
+                    <th class="border px-4 py-2">title</th>
+                    <th class="border px-4 py-2">completed</th>
+                    
+
+                </tr>
+            </thead>
+            <tbody id="data">
+                <!-- JS orqali keladi -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./todos.js"></script>
+</body>
+
+</html>

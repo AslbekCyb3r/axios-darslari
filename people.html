@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Posts Table</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Axios CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body class="bg-gray-100 p-10">
+
+    <div class="max-w-7xl mx-auto bg-white shadow-xl rounded-xl p-6">
+        <h1 class="text-2xl font-bold mb-6 text-center">Posts Jadvali</h1>
+
+        <table class="w-full border-collapse">
+            <thead>
+                <tr class="bg-gray-200 text-gray-700">
+                    <th class="border px-4 py-2">User ID</th>
+                    <th class="border px-4 py-2">ID</th>
+                    <th class="border px-4 py-2">Title</th>
+                    <th class="border px-4 py-2">Body</th>
+                </tr>
+            </thead>
+            <tbody id="data">
+                <!-- JS orqali keladi -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="people.js"></script>
+</body>
+</html>
